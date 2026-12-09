@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --font-futura: "Futura PT", "Jost", "Futura", "Century Gothic", sans-serif;
+  --color-wink-blue: #8fbfe6;
+  --color-wink-cream: #f7f5f1;
+  --color-wink-foot: #141414;
+  --color-wink-muted: #a9a9a9;
+  --color-wink-rule: #4a5868;
+}
+
+html,
+body {
+  background: #000;
+  -webkit-font-smoothing: antialiased;
+}
